@@ -1,0 +1,19 @@
+@use "../colors" as *;
+
+:root {
+  --color-primary: #{$purple-600};
+  --color-primary-hover: #{$purple-700};
+
+  --color-success: #{$green-600};
+  --color-warning: #{$yellow-600};
+  --color-danger: #{$red-600};
+  --color-info: #{$blue-600};
+
+  --color-bg: #{$white};
+  --color-bg-subtle: #{$purple-50};
+
+  --color-text-primary: #{$black};
+  --color-text-secondary: #{$purple-900};
+
+  --color-border: #{$purple-200};
+}

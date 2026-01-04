@@ -1,0 +1,19 @@
+@use "../colors" as *;
+
+[data-theme="dark"] {
+  --color-primary: #{$purple-400};
+  --color-primary-hover: #{$purple-300};
+
+  --color-success: #{$green-400};
+  --color-warning: #{$yellow-400};
+  --color-danger: #{$red-400};
+  --color-info: #{$blue-400};
+
+  --color-bg: #{$black};
+  --color-bg-subtle: #{$purple-900};
+
+  --color-text-primary: #{$white};
+  --color-text-secondary: #{$purple-200};
+
+  --color-border: #{$purple-700};
+}
